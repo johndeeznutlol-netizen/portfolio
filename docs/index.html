@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil – Portfolio</title>
+  <meta name="description" content="Portfolio : projets, stages, compétences et veille technologique.">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data.js"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" data-profil="nom">Portfolio</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="veilles.html">Veilles</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden>Mode clair</button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" aria-labelledby="titre-page">
+      <div class="wrap">
+        <p class="status" data-profil="recherche" hidden></p>
+        <h1 id="titre-page" data-profil="nom">Portfolio</h1>
+        <p class="lead" data-profil="titre"></p>
+        <div class="prose" data-profil="presentation"></div>
+        <div class="hero-actions">
+          <a class="btn" href="projets.html">Voir mes projets</a>
+          <a class="btn btn-secondary" href="parcours.html">Mon parcours</a>
+        </div>
+        <ul class="contacts" aria-label="Me contacter" data-profil-contacts hidden></ul>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="section" aria-labelledby="titre-projets">
+        <div class="section-head">
+          <h2 id="titre-projets">Projets</h2>
+          <a href="projets.html">Voir tous les projets</a>
+        </div>
+        <div data-collection="projets" data-limit="3" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des projets…</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-stages">
+        <div class="section-head">
+          <h2 id="titre-stages">Stages</h2>
+          <a href="stages.html">Voir tous les stages</a>
+        </div>
+        <div data-collection="stages" data-limit="3" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des stages…</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-competences">
+        <div class="section-head">
+          <h2 id="titre-competences">Compétences</h2>
+          <a href="parcours.html">Voir mon parcours</a>
+        </div>
+        <div data-collection="competences" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des compétences…</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-veilles">
+        <div class="section-head">
+          <h2 id="titre-veilles">Dernières veilles</h2>
+          <a href="veilles.html">Voir toutes les veilles</a>
+        </div>
+        <div data-collection="veilles" data-limit="3" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des veilles…</p>
+        </div>
+      </section>
+
+      <noscript><p class="notice">JavaScript est nécessaire pour afficher les contenus de cette page.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-profil="nom">Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>

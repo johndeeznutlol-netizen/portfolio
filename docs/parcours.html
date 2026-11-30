@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcours – Portfolio</title>
+  <meta name="description" content="Formations, compétences, langues et centres d’intérêt.">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data.js"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" data-profil="nom">Portfolio</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html" aria-current="page">Parcours</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="veilles.html">Veilles</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden>Mode clair</button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Parcours</h1>
+        <p class="lead">Mes formations, mes compétences et ce qui m’intéresse en dehors du code.</p>
+      </div>
+
+      <section class="section" aria-labelledby="titre-formations">
+        <div class="section-head"><h2 id="titre-formations">Formations</h2></div>
+        <div data-collection="formations" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des formations…</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-competences">
+        <div class="section-head"><h2 id="titre-competences">Compétences</h2></div>
+        <div data-collection="competences" data-level="3" aria-busy="true">
+          <p class="empty">Chargement des compétences…</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-langues" hidden>
+        <div class="section-head"><h2 id="titre-langues">Langues</h2></div>
+        <ul class="tags" data-profil-tags="langues"></ul>
+      </section>
+
+      <section class="section" aria-labelledby="titre-interets" hidden>
+        <div class="section-head"><h2 id="titre-interets">Centres d’intérêt</h2></div>
+        <ul class="tags" data-profil-tags="centres_interet"></ul>
+      </section>
+
+      <noscript><p class="notice">JavaScript est nécessaire pour afficher les contenus de cette page.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-profil="nom">Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stages – Portfolio</title>
+  <meta name="description" content="Stages effectués : entreprise, missions et compétences travaillées.">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data.js"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" data-profil="nom">Portfolio</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="stages.html" aria-current="page">Stages</a></li>
+          <li><a href="veilles.html">Veilles</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden>Mode clair</button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Stages</h1>
+        <p class="lead">Mes périodes en entreprise : le contexte, mes missions et ce que j’y ai appris.</p>
+      </div>
+
+      <div class="page-body" data-collection="stages" data-level="2" aria-busy="true">
+        <p class="empty">Chargement des stages…</p>
+      </div>
+      <noscript><p class="notice">JavaScript est nécessaire pour afficher les contenus de cette page.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-profil="nom">Portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>

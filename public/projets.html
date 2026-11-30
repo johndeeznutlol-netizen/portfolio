@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets – Portfolio</title>
+  <meta name="description" content="Projets réalisés : contexte, technologies et liens.">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" data-profil="nom">Portfolio</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="projets.html" aria-current="page">Projets</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="veilles.html">Veilles</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden>Mode clair</button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Projets</h1>
+        <p class="lead">Ce que j’ai construit, avec quelles technologies et dans quel contexte.</p>
+      </div>
+
+      <div class="page-body" data-collection="projets" data-level="2" aria-busy="true">
+        <p class="empty">Chargement des projets…</p>
+      </div>
+      <noscript><p class="notice">JavaScript est nécessaire pour afficher les contenus de cette page.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-profil="nom">Portfolio</p>
+      <p><a href="admin.html">Espace d’administration</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Poppins (poppins-400.woff, poppins-700.woff, sous-ensemble latin)
+Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+Licence : SIL Open Font License 1.1 — https://openfontlicense.org
+Ces fichiers peuvent être utilisés, copiés et redistribués librement avec le site.

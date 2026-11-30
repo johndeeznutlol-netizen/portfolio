@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Administration – Portfolio</title>
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/admin.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Retour au portfolio</a>
+      <div class="bar-actions">
+        <button id="logout" class="btn btn-secondary" type="button" hidden>Se déconnecter</button>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden>Mode clair</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="wrap page-body">
+      <h1>Administration</h1>
+
+      <section id="login" class="admin-section" aria-labelledby="login-title">
+        <h2 id="login-title" tabindex="-1">Connexion</h2>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="password">Mot de passe administrateur</label>
+            <p class="hint" id="password-hint">Il est défini au démarrage du serveur, avec la variable ADMIN_PASSWORD.</p>
+            <input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-hint login-error">
+            <p class="error" id="login-error" role="alert"></p>
+          </div>
+          <button class="btn" type="submit">Se connecter</button>
+        </form>
+        <noscript><p class="notice">JavaScript est nécessaire pour utiliser l’espace d’administration.</p></noscript>
+      </section>
+
+      <div id="panel" class="admin-section" hidden>
+        <nav aria-label="Rubriques à gérer">
+          <ul class="tabs" id="tabs"></ul>
+        </nav>
+
+        <p class="hint">Après vos modifications, double-cliquez sur « Exporter.bat » dans le dossier du portfolio pour mettre à jour le site destiné à GitHub et au jury.</p>
+
+        <p id="admin-status" class="notice" role="status"></p>
+
+        <section id="list-section" class="admin-section" aria-labelledby="section-title">
+          <h2 id="section-title" tabindex="-1"></h2>
+          <div id="list-area"></div>
+        </section>
+
+        <section class="admin-section" aria-labelledby="form-title">
+          <h2 id="form-title" tabindex="-1"></h2>
+          <div id="form-errors" class="error-summary" tabindex="-1" role="alert"></div>
+          <form id="item-form" novalidate>
+            <div id="fields"></div>
+            <div class="actions">
+              <button class="btn" type="submit" id="save-btn">Enregistrer</button>
+              <button class="btn btn-secondary" type="button" id="cancel-btn" hidden>Annuler la modification</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
